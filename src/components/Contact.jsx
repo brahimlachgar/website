@@ -71,7 +71,7 @@ export default function Contact() {
                   { Icon: BiLogoGmail, href: "mailto:lachgarbrahim23@gmail.com" },
                   { Icon: IoLogoLinkedin, href: "https://www.linkedin.com/in/brahim-lachgar-128931389/" },
                   { Icon: IoLogoInstagram, href: "https://www.instagram.com/ur_brvv" },
-                  { Icon: BsGithub, href: "https://github.com/vedoox61" },
+                  { Icon: BsGithub, href: "https://github.com/brahimlachgar" },
                 ].map(({ Icon, href }, index) => (
                   <motion.a
                     key={index}
