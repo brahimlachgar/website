@@ -41,7 +41,7 @@ A modern and responsive portfolio website built using **React**, **TailwindCSS**
 
  **Clone the repository:**
 ```bash
-git clone https://github.com/vedoox61/website.git
+git clone https://github.com/brahimlachgar/website.git
 ```
  ---
 
@@ -50,7 +50,7 @@ git clone https://github.com/vedoox61/website.git
 - Email: lachgarbrahim23@gmail.com   
  - Location: Agadir, Morocco
  - LinkedIn: [LinkedIn](www.linkedin.com/in/brahim-lachgar-128931389)
- - GitHub: [GitHub](https://github.com/vedoox61)
+ - GitHub: [GitHub](https://github.com/brahimlachgar)
  - Instagram: [Instagram](https://www.instagram.com/ur_brvv)
 
 ---
